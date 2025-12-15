@@ -1,0 +1,15 @@
+C:\Users\joshu\Documents\Code\ZooParkInheritance\ZooParkInheritance\obj\Debug\net6.0\ZooParkInheritance.csproj.AssemblyReference.cache
+C:\Users\joshu\Documents\Code\ZooParkInheritance\ZooParkInheritance\obj\Debug\net6.0\ZooParkInheritance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Documents\Code\ZooParkInheritance\ZooParkInheritance\obj\Debug\net6.0\ZooParkInheritance.AssemblyInfoInputs.cache
+C:\Users\joshu\Documents\Code\ZooParkInheritance\ZooParkInheritance\obj\Debug\net6.0\ZooParkInheritance.AssemblyInfo.cs
+C:\Users\joshu\Documents\Code\ZooParkInheritance\ZooParkInheritance\obj\Debug\net6.0\ZooParkInheritance.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Documents\Code\ZooParkInheritance\ZooParkInheritance\bin\Debug\net6.0\ZooParkInheritance.exe
+C:\Users\joshu\Documents\Code\ZooParkInheritance\ZooParkInheritance\bin\Debug\net6.0\ZooParkInheritance.deps.json
+C:\Users\joshu\Documents\Code\ZooParkInheritance\ZooParkInheritance\bin\Debug\net6.0\ZooParkInheritance.runtimeconfig.json
+C:\Users\joshu\Documents\Code\ZooParkInheritance\ZooParkInheritance\bin\Debug\net6.0\ZooParkInheritance.dll
+C:\Users\joshu\Documents\Code\ZooParkInheritance\ZooParkInheritance\bin\Debug\net6.0\ZooParkInheritance.pdb
+C:\Users\joshu\Documents\Code\ZooParkInheritance\ZooParkInheritance\obj\Debug\net6.0\ZooParkInheritance.dll
+C:\Users\joshu\Documents\Code\ZooParkInheritance\ZooParkInheritance\obj\Debug\net6.0\refint\ZooParkInheritance.dll
+C:\Users\joshu\Documents\Code\ZooParkInheritance\ZooParkInheritance\obj\Debug\net6.0\ZooParkInheritance.pdb
+C:\Users\joshu\Documents\Code\ZooParkInheritance\ZooParkInheritance\obj\Debug\net6.0\ZooParkInheritance.genruntimeconfig.cache
+C:\Users\joshu\Documents\Code\ZooParkInheritance\ZooParkInheritance\obj\Debug\net6.0\ref\ZooParkInheritance.dll

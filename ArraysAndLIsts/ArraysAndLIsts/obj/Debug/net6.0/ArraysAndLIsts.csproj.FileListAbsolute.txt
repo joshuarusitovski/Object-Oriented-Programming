@@ -1,0 +1,15 @@
+C:\Users\joshu\Documents\Code\ArraysAndLIsts\ArraysAndLIsts\bin\Debug\net6.0\ArraysAndLIsts.exe
+C:\Users\joshu\Documents\Code\ArraysAndLIsts\ArraysAndLIsts\bin\Debug\net6.0\ArraysAndLIsts.deps.json
+C:\Users\joshu\Documents\Code\ArraysAndLIsts\ArraysAndLIsts\bin\Debug\net6.0\ArraysAndLIsts.runtimeconfig.json
+C:\Users\joshu\Documents\Code\ArraysAndLIsts\ArraysAndLIsts\bin\Debug\net6.0\ArraysAndLIsts.dll
+C:\Users\joshu\Documents\Code\ArraysAndLIsts\ArraysAndLIsts\bin\Debug\net6.0\ArraysAndLIsts.pdb
+C:\Users\joshu\Documents\Code\ArraysAndLIsts\ArraysAndLIsts\obj\Debug\net6.0\ArraysAndLIsts.csproj.AssemblyReference.cache
+C:\Users\joshu\Documents\Code\ArraysAndLIsts\ArraysAndLIsts\obj\Debug\net6.0\ArraysAndLIsts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Documents\Code\ArraysAndLIsts\ArraysAndLIsts\obj\Debug\net6.0\ArraysAndLIsts.AssemblyInfoInputs.cache
+C:\Users\joshu\Documents\Code\ArraysAndLIsts\ArraysAndLIsts\obj\Debug\net6.0\ArraysAndLIsts.AssemblyInfo.cs
+C:\Users\joshu\Documents\Code\ArraysAndLIsts\ArraysAndLIsts\obj\Debug\net6.0\ArraysAndLIsts.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Documents\Code\ArraysAndLIsts\ArraysAndLIsts\obj\Debug\net6.0\ArraysAndLIsts.dll
+C:\Users\joshu\Documents\Code\ArraysAndLIsts\ArraysAndLIsts\obj\Debug\net6.0\refint\ArraysAndLIsts.dll
+C:\Users\joshu\Documents\Code\ArraysAndLIsts\ArraysAndLIsts\obj\Debug\net6.0\ArraysAndLIsts.pdb
+C:\Users\joshu\Documents\Code\ArraysAndLIsts\ArraysAndLIsts\obj\Debug\net6.0\ArraysAndLIsts.genruntimeconfig.cache
+C:\Users\joshu\Documents\Code\ArraysAndLIsts\ArraysAndLIsts\obj\Debug\net6.0\ref\ArraysAndLIsts.dll

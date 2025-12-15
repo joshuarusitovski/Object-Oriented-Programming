@@ -1,0 +1,15 @@
+C:\Users\joshu\Documents\Code\GuessingNumber\GuessingNumber\obj\Debug\net6.0\GuessingNumber.csproj.AssemblyReference.cache
+C:\Users\joshu\Documents\Code\GuessingNumber\GuessingNumber\obj\Debug\net6.0\GuessingNumber.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Documents\Code\GuessingNumber\GuessingNumber\obj\Debug\net6.0\GuessingNumber.AssemblyInfoInputs.cache
+C:\Users\joshu\Documents\Code\GuessingNumber\GuessingNumber\obj\Debug\net6.0\GuessingNumber.AssemblyInfo.cs
+C:\Users\joshu\Documents\Code\GuessingNumber\GuessingNumber\obj\Debug\net6.0\GuessingNumber.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Documents\Code\GuessingNumber\GuessingNumber\bin\Debug\net6.0\GuessingNumber.exe
+C:\Users\joshu\Documents\Code\GuessingNumber\GuessingNumber\bin\Debug\net6.0\GuessingNumber.deps.json
+C:\Users\joshu\Documents\Code\GuessingNumber\GuessingNumber\bin\Debug\net6.0\GuessingNumber.runtimeconfig.json
+C:\Users\joshu\Documents\Code\GuessingNumber\GuessingNumber\bin\Debug\net6.0\GuessingNumber.dll
+C:\Users\joshu\Documents\Code\GuessingNumber\GuessingNumber\bin\Debug\net6.0\GuessingNumber.pdb
+C:\Users\joshu\Documents\Code\GuessingNumber\GuessingNumber\obj\Debug\net6.0\GuessingNumber.dll
+C:\Users\joshu\Documents\Code\GuessingNumber\GuessingNumber\obj\Debug\net6.0\refint\GuessingNumber.dll
+C:\Users\joshu\Documents\Code\GuessingNumber\GuessingNumber\obj\Debug\net6.0\GuessingNumber.pdb
+C:\Users\joshu\Documents\Code\GuessingNumber\GuessingNumber\obj\Debug\net6.0\GuessingNumber.genruntimeconfig.cache
+C:\Users\joshu\Documents\Code\GuessingNumber\GuessingNumber\obj\Debug\net6.0\ref\GuessingNumber.dll

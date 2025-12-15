@@ -1,0 +1,15 @@
+C:\Users\joshu\Documents\Code\DivisibleFour\DivisibleFour\bin\Debug\net6.0\DivisibleFour.exe
+C:\Users\joshu\Documents\Code\DivisibleFour\DivisibleFour\bin\Debug\net6.0\DivisibleFour.deps.json
+C:\Users\joshu\Documents\Code\DivisibleFour\DivisibleFour\bin\Debug\net6.0\DivisibleFour.runtimeconfig.json
+C:\Users\joshu\Documents\Code\DivisibleFour\DivisibleFour\bin\Debug\net6.0\DivisibleFour.dll
+C:\Users\joshu\Documents\Code\DivisibleFour\DivisibleFour\bin\Debug\net6.0\DivisibleFour.pdb
+C:\Users\joshu\Documents\Code\DivisibleFour\DivisibleFour\obj\Debug\net6.0\DivisibleFour.csproj.AssemblyReference.cache
+C:\Users\joshu\Documents\Code\DivisibleFour\DivisibleFour\obj\Debug\net6.0\DivisibleFour.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Documents\Code\DivisibleFour\DivisibleFour\obj\Debug\net6.0\DivisibleFour.AssemblyInfoInputs.cache
+C:\Users\joshu\Documents\Code\DivisibleFour\DivisibleFour\obj\Debug\net6.0\DivisibleFour.AssemblyInfo.cs
+C:\Users\joshu\Documents\Code\DivisibleFour\DivisibleFour\obj\Debug\net6.0\DivisibleFour.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Documents\Code\DivisibleFour\DivisibleFour\obj\Debug\net6.0\DivisibleFour.dll
+C:\Users\joshu\Documents\Code\DivisibleFour\DivisibleFour\obj\Debug\net6.0\refint\DivisibleFour.dll
+C:\Users\joshu\Documents\Code\DivisibleFour\DivisibleFour\obj\Debug\net6.0\DivisibleFour.pdb
+C:\Users\joshu\Documents\Code\DivisibleFour\DivisibleFour\obj\Debug\net6.0\DivisibleFour.genruntimeconfig.cache
+C:\Users\joshu\Documents\Code\DivisibleFour\DivisibleFour\obj\Debug\net6.0\ref\DivisibleFour.dll

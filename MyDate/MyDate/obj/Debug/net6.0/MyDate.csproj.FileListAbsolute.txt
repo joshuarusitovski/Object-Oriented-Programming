@@ -1,0 +1,15 @@
+C:\Users\joshu\Documents\Code\MyDate\MyDate\bin\Debug\net6.0\MyDate.exe
+C:\Users\joshu\Documents\Code\MyDate\MyDate\bin\Debug\net6.0\MyDate.deps.json
+C:\Users\joshu\Documents\Code\MyDate\MyDate\bin\Debug\net6.0\MyDate.runtimeconfig.json
+C:\Users\joshu\Documents\Code\MyDate\MyDate\bin\Debug\net6.0\MyDate.dll
+C:\Users\joshu\Documents\Code\MyDate\MyDate\bin\Debug\net6.0\MyDate.pdb
+C:\Users\joshu\Documents\Code\MyDate\MyDate\obj\Debug\net6.0\MyDate.csproj.AssemblyReference.cache
+C:\Users\joshu\Documents\Code\MyDate\MyDate\obj\Debug\net6.0\MyDate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Documents\Code\MyDate\MyDate\obj\Debug\net6.0\MyDate.AssemblyInfoInputs.cache
+C:\Users\joshu\Documents\Code\MyDate\MyDate\obj\Debug\net6.0\MyDate.AssemblyInfo.cs
+C:\Users\joshu\Documents\Code\MyDate\MyDate\obj\Debug\net6.0\MyDate.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Documents\Code\MyDate\MyDate\obj\Debug\net6.0\MyDate.dll
+C:\Users\joshu\Documents\Code\MyDate\MyDate\obj\Debug\net6.0\refint\MyDate.dll
+C:\Users\joshu\Documents\Code\MyDate\MyDate\obj\Debug\net6.0\MyDate.pdb
+C:\Users\joshu\Documents\Code\MyDate\MyDate\obj\Debug\net6.0\MyDate.genruntimeconfig.cache
+C:\Users\joshu\Documents\Code\MyDate\MyDate\obj\Debug\net6.0\ref\MyDate.dll

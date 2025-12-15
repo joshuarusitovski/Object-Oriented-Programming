@@ -1,0 +1,15 @@
+C:\Users\joshu\Documents\Code\q45\q45\bin\Debug\net6.0\q45.exe
+C:\Users\joshu\Documents\Code\q45\q45\bin\Debug\net6.0\q45.deps.json
+C:\Users\joshu\Documents\Code\q45\q45\bin\Debug\net6.0\q45.runtimeconfig.json
+C:\Users\joshu\Documents\Code\q45\q45\bin\Debug\net6.0\q45.dll
+C:\Users\joshu\Documents\Code\q45\q45\bin\Debug\net6.0\q45.pdb
+C:\Users\joshu\Documents\Code\q45\q45\obj\Debug\net6.0\q45.csproj.AssemblyReference.cache
+C:\Users\joshu\Documents\Code\q45\q45\obj\Debug\net6.0\q45.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Documents\Code\q45\q45\obj\Debug\net6.0\q45.AssemblyInfoInputs.cache
+C:\Users\joshu\Documents\Code\q45\q45\obj\Debug\net6.0\q45.AssemblyInfo.cs
+C:\Users\joshu\Documents\Code\q45\q45\obj\Debug\net6.0\q45.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Documents\Code\q45\q45\obj\Debug\net6.0\q45.dll
+C:\Users\joshu\Documents\Code\q45\q45\obj\Debug\net6.0\refint\q45.dll
+C:\Users\joshu\Documents\Code\q45\q45\obj\Debug\net6.0\q45.pdb
+C:\Users\joshu\Documents\Code\q45\q45\obj\Debug\net6.0\q45.genruntimeconfig.cache
+C:\Users\joshu\Documents\Code\q45\q45\obj\Debug\net6.0\ref\q45.dll

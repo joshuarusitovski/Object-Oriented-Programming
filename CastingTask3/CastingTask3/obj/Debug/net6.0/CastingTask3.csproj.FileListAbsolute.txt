@@ -1,0 +1,15 @@
+C:\Users\joshu\Documents\Code\CastingTask3\CastingTask3\bin\Debug\net6.0\CastingTask3.exe
+C:\Users\joshu\Documents\Code\CastingTask3\CastingTask3\bin\Debug\net6.0\CastingTask3.deps.json
+C:\Users\joshu\Documents\Code\CastingTask3\CastingTask3\bin\Debug\net6.0\CastingTask3.runtimeconfig.json
+C:\Users\joshu\Documents\Code\CastingTask3\CastingTask3\bin\Debug\net6.0\CastingTask3.dll
+C:\Users\joshu\Documents\Code\CastingTask3\CastingTask3\bin\Debug\net6.0\CastingTask3.pdb
+C:\Users\joshu\Documents\Code\CastingTask3\CastingTask3\obj\Debug\net6.0\CastingTask3.csproj.AssemblyReference.cache
+C:\Users\joshu\Documents\Code\CastingTask3\CastingTask3\obj\Debug\net6.0\CastingTask3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Documents\Code\CastingTask3\CastingTask3\obj\Debug\net6.0\CastingTask3.AssemblyInfoInputs.cache
+C:\Users\joshu\Documents\Code\CastingTask3\CastingTask3\obj\Debug\net6.0\CastingTask3.AssemblyInfo.cs
+C:\Users\joshu\Documents\Code\CastingTask3\CastingTask3\obj\Debug\net6.0\CastingTask3.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Documents\Code\CastingTask3\CastingTask3\obj\Debug\net6.0\CastingTask3.dll
+C:\Users\joshu\Documents\Code\CastingTask3\CastingTask3\obj\Debug\net6.0\refint\CastingTask3.dll
+C:\Users\joshu\Documents\Code\CastingTask3\CastingTask3\obj\Debug\net6.0\CastingTask3.pdb
+C:\Users\joshu\Documents\Code\CastingTask3\CastingTask3\obj\Debug\net6.0\CastingTask3.genruntimeconfig.cache
+C:\Users\joshu\Documents\Code\CastingTask3\CastingTask3\obj\Debug\net6.0\ref\CastingTask3.dll

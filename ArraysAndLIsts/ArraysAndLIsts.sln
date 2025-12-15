@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33815.320
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArraysAndLIsts", "ArraysAndLIsts\ArraysAndLIsts.csproj", "{31379FF1-BA8A-4C49-A71E-55B13DC5CFEA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{31379FF1-BA8A-4C49-A71E-55B13DC5CFEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31379FF1-BA8A-4C49-A71E-55B13DC5CFEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31379FF1-BA8A-4C49-A71E-55B13DC5CFEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31379FF1-BA8A-4C49-A71E-55B13DC5CFEA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {97A75C36-45B2-400E-A2DB-713462107BCF}
+	EndGlobalSection
+EndGlobal

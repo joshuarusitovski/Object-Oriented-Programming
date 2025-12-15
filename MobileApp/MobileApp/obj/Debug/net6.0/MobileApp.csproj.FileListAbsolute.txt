@@ -1,0 +1,15 @@
+C:\Users\joshu\Documents\Code\MobileApp\MobileApp\obj\Debug\net6.0\MobileApp.csproj.AssemblyReference.cache
+C:\Users\joshu\Documents\Code\MobileApp\MobileApp\obj\Debug\net6.0\MobileApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Documents\Code\MobileApp\MobileApp\obj\Debug\net6.0\MobileApp.AssemblyInfoInputs.cache
+C:\Users\joshu\Documents\Code\MobileApp\MobileApp\obj\Debug\net6.0\MobileApp.AssemblyInfo.cs
+C:\Users\joshu\Documents\Code\MobileApp\MobileApp\obj\Debug\net6.0\MobileApp.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Documents\Code\MobileApp\MobileApp\bin\Debug\net6.0\MobileApp.exe
+C:\Users\joshu\Documents\Code\MobileApp\MobileApp\bin\Debug\net6.0\MobileApp.deps.json
+C:\Users\joshu\Documents\Code\MobileApp\MobileApp\bin\Debug\net6.0\MobileApp.runtimeconfig.json
+C:\Users\joshu\Documents\Code\MobileApp\MobileApp\bin\Debug\net6.0\MobileApp.dll
+C:\Users\joshu\Documents\Code\MobileApp\MobileApp\bin\Debug\net6.0\MobileApp.pdb
+C:\Users\joshu\Documents\Code\MobileApp\MobileApp\obj\Debug\net6.0\MobileApp.dll
+C:\Users\joshu\Documents\Code\MobileApp\MobileApp\obj\Debug\net6.0\refint\MobileApp.dll
+C:\Users\joshu\Documents\Code\MobileApp\MobileApp\obj\Debug\net6.0\MobileApp.pdb
+C:\Users\joshu\Documents\Code\MobileApp\MobileApp\obj\Debug\net6.0\MobileApp.genruntimeconfig.cache
+C:\Users\joshu\Documents\Code\MobileApp\MobileApp\obj\Debug\net6.0\ref\MobileApp.dll

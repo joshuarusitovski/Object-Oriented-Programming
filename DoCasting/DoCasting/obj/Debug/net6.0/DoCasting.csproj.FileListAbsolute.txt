@@ -1,0 +1,15 @@
+C:\Users\joshu\Documents\Code\DoCasting\DoCasting\bin\Debug\net6.0\DoCasting.exe
+C:\Users\joshu\Documents\Code\DoCasting\DoCasting\bin\Debug\net6.0\DoCasting.deps.json
+C:\Users\joshu\Documents\Code\DoCasting\DoCasting\bin\Debug\net6.0\DoCasting.runtimeconfig.json
+C:\Users\joshu\Documents\Code\DoCasting\DoCasting\bin\Debug\net6.0\DoCasting.dll
+C:\Users\joshu\Documents\Code\DoCasting\DoCasting\bin\Debug\net6.0\DoCasting.pdb
+C:\Users\joshu\Documents\Code\DoCasting\DoCasting\obj\Debug\net6.0\DoCasting.csproj.AssemblyReference.cache
+C:\Users\joshu\Documents\Code\DoCasting\DoCasting\obj\Debug\net6.0\DoCasting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Documents\Code\DoCasting\DoCasting\obj\Debug\net6.0\DoCasting.AssemblyInfoInputs.cache
+C:\Users\joshu\Documents\Code\DoCasting\DoCasting\obj\Debug\net6.0\DoCasting.AssemblyInfo.cs
+C:\Users\joshu\Documents\Code\DoCasting\DoCasting\obj\Debug\net6.0\DoCasting.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Documents\Code\DoCasting\DoCasting\obj\Debug\net6.0\DoCasting.dll
+C:\Users\joshu\Documents\Code\DoCasting\DoCasting\obj\Debug\net6.0\refint\DoCasting.dll
+C:\Users\joshu\Documents\Code\DoCasting\DoCasting\obj\Debug\net6.0\DoCasting.pdb
+C:\Users\joshu\Documents\Code\DoCasting\DoCasting\obj\Debug\net6.0\DoCasting.genruntimeconfig.cache
+C:\Users\joshu\Documents\Code\DoCasting\DoCasting\obj\Debug\net6.0\ref\DoCasting.dll

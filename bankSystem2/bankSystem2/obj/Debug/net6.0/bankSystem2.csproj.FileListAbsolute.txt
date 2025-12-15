@@ -1,0 +1,15 @@
+C:\Users\joshu\Documents\Code\bankSystem2\bankSystem2\bin\Debug\net6.0\bankSystem2.exe
+C:\Users\joshu\Documents\Code\bankSystem2\bankSystem2\bin\Debug\net6.0\bankSystem2.deps.json
+C:\Users\joshu\Documents\Code\bankSystem2\bankSystem2\bin\Debug\net6.0\bankSystem2.runtimeconfig.json
+C:\Users\joshu\Documents\Code\bankSystem2\bankSystem2\bin\Debug\net6.0\bankSystem2.dll
+C:\Users\joshu\Documents\Code\bankSystem2\bankSystem2\bin\Debug\net6.0\bankSystem2.pdb
+C:\Users\joshu\Documents\Code\bankSystem2\bankSystem2\obj\Debug\net6.0\bankSystem2.csproj.AssemblyReference.cache
+C:\Users\joshu\Documents\Code\bankSystem2\bankSystem2\obj\Debug\net6.0\bankSystem2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Documents\Code\bankSystem2\bankSystem2\obj\Debug\net6.0\bankSystem2.AssemblyInfoInputs.cache
+C:\Users\joshu\Documents\Code\bankSystem2\bankSystem2\obj\Debug\net6.0\bankSystem2.AssemblyInfo.cs
+C:\Users\joshu\Documents\Code\bankSystem2\bankSystem2\obj\Debug\net6.0\bankSystem2.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Documents\Code\bankSystem2\bankSystem2\obj\Debug\net6.0\bankSystem2.dll
+C:\Users\joshu\Documents\Code\bankSystem2\bankSystem2\obj\Debug\net6.0\refint\bankSystem2.dll
+C:\Users\joshu\Documents\Code\bankSystem2\bankSystem2\obj\Debug\net6.0\bankSystem2.pdb
+C:\Users\joshu\Documents\Code\bankSystem2\bankSystem2\obj\Debug\net6.0\bankSystem2.genruntimeconfig.cache
+C:\Users\joshu\Documents\Code\bankSystem2\bankSystem2\obj\Debug\net6.0\ref\bankSystem2.dll

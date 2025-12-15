@@ -1,0 +1,15 @@
+C:\Users\joshu\Documents\Code\Repetition\Repetition\bin\Debug\net6.0\Repetition.exe
+C:\Users\joshu\Documents\Code\Repetition\Repetition\bin\Debug\net6.0\Repetition.deps.json
+C:\Users\joshu\Documents\Code\Repetition\Repetition\bin\Debug\net6.0\Repetition.runtimeconfig.json
+C:\Users\joshu\Documents\Code\Repetition\Repetition\bin\Debug\net6.0\Repetition.dll
+C:\Users\joshu\Documents\Code\Repetition\Repetition\bin\Debug\net6.0\Repetition.pdb
+C:\Users\joshu\Documents\Code\Repetition\Repetition\obj\Debug\net6.0\Repetition.csproj.AssemblyReference.cache
+C:\Users\joshu\Documents\Code\Repetition\Repetition\obj\Debug\net6.0\Repetition.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joshu\Documents\Code\Repetition\Repetition\obj\Debug\net6.0\Repetition.AssemblyInfoInputs.cache
+C:\Users\joshu\Documents\Code\Repetition\Repetition\obj\Debug\net6.0\Repetition.AssemblyInfo.cs
+C:\Users\joshu\Documents\Code\Repetition\Repetition\obj\Debug\net6.0\Repetition.csproj.CoreCompileInputs.cache
+C:\Users\joshu\Documents\Code\Repetition\Repetition\obj\Debug\net6.0\Repetition.dll
+C:\Users\joshu\Documents\Code\Repetition\Repetition\obj\Debug\net6.0\refint\Repetition.dll
+C:\Users\joshu\Documents\Code\Repetition\Repetition\obj\Debug\net6.0\Repetition.pdb
+C:\Users\joshu\Documents\Code\Repetition\Repetition\obj\Debug\net6.0\Repetition.genruntimeconfig.cache
+C:\Users\joshu\Documents\Code\Repetition\Repetition\obj\Debug\net6.0\ref\Repetition.dll
